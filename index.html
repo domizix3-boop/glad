@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal organizer na Tijuca, Rio de Janeiro | Gladys Postachian</title>
+    <meta name="description" content="Organização residencial de alto padrão na Tijuca e no Rio de Janeiro, com equipe própria: closets, escritório, banheiros, pós-mudança e desapego. Nota 5,0 no Google em 56 avaliações." />
+    <meta name="theme-color" content="#F8F5EF" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content="Gladys Postachian, Personal Organizer" />
+    <meta property="og:description" content="Organização residencial de alto padrão na Tijuca e no Rio de Janeiro, com equipe própria." />
+    <meta property="og:image" content="/og.jpg" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preload" as="image" type="image/avif" imagesrcset="/img/topo-movel-480.avif 480w, /img/topo-movel-800.avif 800w, /img/topo-movel-1080.avif 1080w" imagesizes="100vw" media="(max-width: 767px), (max-width: 1023px) and (orientation: portrait)" fetchpriority="high" />
+    <link rel="preload" as="image" type="image/avif" imagesrcset="/img/topo-1200.avif 1200w, /img/topo-1920.avif 1920w, /img/topo-2560.avif 2560w" imagesizes="100vw" media="(min-width: 1024px), (min-width: 768px) and (orientation: landscape)" fetchpriority="high" />
+    <script>
+      // portas da abertura: uma vez por visita, e nunca de novo depois que correram
+      (function (d) {
+        try { if (sessionStorage.abriu) d.classList.add('ja-abriu'); sessionStorage.abriu = 1; } catch (e) {}
+        addEventListener('animationend', function (e) { if (e.animationName === 'sumir') d.classList.add('ja-abriu'); });
+      })(document.documentElement);
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Gladys Postachian, Personal Organizer",
+        "description": "Organização residencial de alto padrão, com equipe própria.",
+        "telephone": "+55 21 99943-7993",
+        "areaServed": ["Tijuca, Rio de Janeiro", "Rio de Janeiro"],
+        "founder": { "@type": "Person", "name": "Gladys Postachian" },
+        "address": { "@type": "PostalAddress", "streetAddress": "Tijuca", "addressLocality": "Rio de Janeiro", "addressRegion": "RJ", "addressCountry": "BR" },
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "08:00",
+          "closes": "22:00"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"><!--app-html--></div>
+    <noscript><style>[data-torto]{transform:none!important}.so-com-js,[data-porta]{display:none!important}[data-dobra]{visibility:visible!important;grid-template-rows:1fr!important}</style></noscript>
+    <script>setTimeout(function(){var d=document.documentElement;if(!('pronto' in d.dataset))d.classList.add('sem-js')},7000)</script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
